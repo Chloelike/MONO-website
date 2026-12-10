@@ -70,3 +70,46 @@
 
 .fr-duo{position:relative}.fr-duo .duo-back{width:210px;transform:rotate(-6deg) translateX(-70px)}.fr-duo .duo-front{width:210px;position:absolute;transform:rotate(5deg) translateX(80px) translateY(20px)}.fr-duo:hover .duo-back{transform:rotate(-4deg) translateX(-74px) translateY(-4px)}.fr-duo:hover .duo-front{transform:rotate(3deg) translateX(84px) translateY(14px)}
 @media(max-width:560px){.fr-duo .duo-back,.fr-duo .duo-front{width:150px}.fr-duo .duo-back{transform:rotate(-6deg) translateX(-50px)}.fr-duo .duo-front{transform:rotate(5deg) translateX(55px) translateY(16px)}}
+
+/* ---------- Polish pass ---------- */
+:root{--serif:'Instrument Serif',Georgia,'Times New Roman',serif}
+.hero h1,.section-heading h2,.story-grid h2,.together h2,.closing h2,.fr-text h2,.build h2,.team-title,.faq-grid h2,.details .section-heading h2{letter-spacing:-.02em;font-weight:400}
+.hero h1{letter-spacing:-.03em;line-height:.95}
+.section-heading h2,.fr-text h2,.build h2,.team-title,.faq-grid h2{line-height:1}
+.fr-text h2{font-size:clamp(42px,4.4vw,62px)}
+.month-head h3,.story-paper .quote,.archive-tag p,.stage-note,.empty-note,.tour-info h3,.detail h3,.tc p,.hp-tag p{letter-spacing:-.01em}
+/* marquee */
+.marquee{background:var(--red);color:var(--paper);overflow:hidden;padding:22px 0;border-top:1px solid #0000;white-space:nowrap}
+.marquee-track{display:inline-flex;align-items:center;gap:34px;animation:marq 38s linear infinite;font:italic 34px/1 var(--serif);padding-left:34px}
+.marquee-track i{font-style:normal;font-size:20px;opacity:.6}
+@keyframes marq{to{transform:translateX(-50%)}}
+.marquee:hover .marquee-track{animation-play-state:paused}
+/* features */
+#features{padding-top:110px}
+.feature-row{border-bottom:0;padding:56px 0;gap:90px}
+.fr-visual{position:relative;overflow:hidden;min-height:560px;border-radius:28px;background-image:radial-gradient(circle at 30% 20%,#ffffff70,transparent 55%)}
+.fr-big{position:absolute;left:26px;top:-50px;font:italic 220px/1 var(--serif);color:#20211e10;pointer-events:none;user-select:none}
+.fr-visual .phone{box-shadow:0 30px 60px #20211e26,0 6px 14px #20211e14;animation:float 7s ease-in-out infinite}
+.fr-duo .duo-front{animation-delay:-3.5s}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.fr-text .eyebrow{margin-bottom:6px}
+.fr-list li{transition:padding-left .25s var(--ease)}
+.fr-list li:hover{padding-left:30px}
+/* details */
+.detail .glyph{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:14px;background:#b3473214;color:var(--red);margin:14px 0 4px}
+.details-grid .detail{transition:transform .3s var(--ease),box-shadow .3s}
+.details-grid .detail:hover{transform:translateY(-6px);box-shadow:0 18px 40px #20211e14}
+/* team */
+.tc{position:relative;overflow:hidden}
+.tc:before{content:'';position:absolute;left:0;right:0;top:0;height:5px;background:var(--c,var(--red))}
+.tc:nth-child(1){--c:#b34732}.tc:nth-child(2){--c:#7f8a6c}.tc:nth-child(3){--c:#c08a6a}.tc:nth-child(4){--c:#5d6b73}
+.tc:hover{transform:translateY(-6px) rotate(-1deg)}
+.tc p{font-size:30px}
+/* build list hover */
+.stack li{transition:background .2s}
+.stack li:hover{background:#ffffff55}
+/* buttons */
+.btn-dark{box-shadow:0 10px 24px #20211e24}
+@media(max-width:800px){.feature-row{padding:40px 0;gap:30px}.fr-visual{min-height:460px}.fr-big{font-size:160px}}
+@media(max-width:560px){.marquee{padding:16px 0}.marquee-track{font-size:24px;gap:22px}.fr-visual{min-height:400px;border-radius:22px}.fr-big{font-size:130px;left:16px;top:-30px}#features{padding-top:70px}}
+@media(prefers-reduced-motion:reduce){.marquee-track,.fr-visual .phone{animation:none}}
