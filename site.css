@@ -159,3 +159,45 @@
 @media(max-width:800px){.fr-visual{min-height:520px}.fr-phone{width:240px}.fr-duo .duo-back,.fr-duo .duo-front{width:210px}.fr-duo .duo-back{transform:rotate(-7deg) translateX(-70px)}.fr-duo .duo-front{transform:rotate(5deg) translateX(75px) translateY(20px)}}
 @media(max-width:560px){.gallery{padding:64px 0 50px}.g-phone{width:190px}.g-track{gap:28px}.g-card figcaption{font-size:18px}.fr-visual{min-height:440px}.fr-phone{width:205px}.fr-duo .duo-back,.fr-duo .duo-front{width:165px}.fr-duo .duo-back{transform:rotate(-7deg) translateX(-52px)}.fr-duo .duo-front{transform:rotate(5deg) translateX(56px) translateY(16px)}}
 @media(prefers-reduced-motion:reduce){.g-track{animation:none}.g-viewport{overflow-x:auto}.hero-phone,.month-card,.archive-tag{translate:none}}
+
+/* ---------- Refinement pass: calmer, more professional ---------- */
+/* restrained palette for feature panels */
+.fr-visual,.fr-visual.tint-rose,.fr-visual.tint-sand,.fr-visual.tint-blue,.fr-visual.tint-sage{background:#ebe8df;background-image:none;border:1px solid #20211e12;border-radius:20px}
+.fr-big{display:none}
+/* phones: straight, no bobbing */
+.fr-visual .phone{animation:none}
+.fr-phone{transform:none}
+.fr-visual:hover .fr-phone{transform:translateY(-4px)}
+.fr-duo .duo-back{transform:translateX(-82px) translateY(-14px)}
+.fr-duo .duo-front{transform:translateX(88px) translateY(18px)}
+.fr-duo:hover .duo-back{transform:translateX(-82px) translateY(-18px)}
+.fr-duo:hover .duo-front{transform:translateX(88px) translateY(14px)}
+.js-ready .fr-visual.reveal .phone{rotate:0deg;scale:.96;translate:0 24px;transition:opacity .8s var(--ease),scale .8s var(--ease),translate .8s var(--ease)}
+.js-ready .fr-visual.reveal.in .phone{scale:1;translate:0 0}
+.fr-list li:hover{padding-left:24px}
+/* gallery: aligned, slower, quieter */
+.g-card:nth-child(odd) .g-phone,.g-card:nth-child(even) .g-phone{transform:none}
+.g-card:hover .g-phone{transform:translateY(-8px)}
+.g-track{animation-duration:110s}
+.g-card figcaption{font:500 11px var(--sans,Arial);letter-spacing:.14em;text-transform:uppercase;color:#9c9889}
+/* marquee: understated band */
+.marquee{background:transparent;color:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0}
+.marquee-track{font-size:26px;animation-duration:70s;color:#20211eb3}
+.marquee-track i{color:var(--red);opacity:.8;font-size:14px}
+/* cards: no tilts or colored bars */
+.tc:before{display:none}
+.tc:hover{transform:translateY(-3px)}
+.tc{border-radius:14px}
+.details-grid .detail{border-radius:14px}
+.details-grid .detail:hover{transform:translateY(-3px);box-shadow:0 12px 28px #20211e10}
+.detail .glyph{border-radius:12px;width:44px;height:44px}
+.av{width:64px;height:64px;font-size:28px}
+/* typography rhythm */
+.fr-text h2,.section-heading h2,.build h2,.team-title,.faq-grid h2{letter-spacing:-.015em}
+.fr-text p,.build-intro,.team-note{font-size:15px;line-height:1.75}
+/* softer shadows overall */
+.fr-visual .phone,.g-phone{box-shadow:0 24px 50px #20211e22}
+.btn-dark{box-shadow:none}
+@media(max-width:560px){.fr-duo .duo-back{transform:translateX(-50px) translateY(-10px)}.fr-duo .duo-front{transform:translateX(54px) translateY(12px)}}
+
+.trailer{padding:90px 0 30px}.trailer-frame{border-radius:16px;box-shadow:0 30px 60px #20211e1f}
