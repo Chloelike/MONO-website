@@ -201,3 +201,6 @@
 @media(max-width:560px){.fr-duo .duo-back{transform:translateX(-50px) translateY(-10px)}.fr-duo .duo-front{transform:translateX(54px) translateY(12px)}}
 
 .trailer{padding:90px 0 30px}.trailer-frame{border-radius:16px;box-shadow:0 30px 60px #20211e1f}
+
+/* marquee band removed */
+.marquee{display:none!important}
