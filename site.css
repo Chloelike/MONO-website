@@ -204,3 +204,37 @@
 
 /* marquee band removed */
 .marquee{display:none!important}
+
+/* ---------- Phone layout tightening ---------- */
+@media(max-width:560px){
+ .wrap{padding-left:20px;padding-right:20px}
+ .section,.details,.team,.build,.faq-section,.gallery{padding-top:56px;padding-bottom:56px}
+ #features{padding-top:56px}
+ .section-heading{margin-bottom:28px}
+ .section-heading h2,.fr-text h2,.build h2,.team-title,.faq-grid h2,.g-head h2{font-size:40px;line-height:1.02}
+ .feature-row{padding:28px 0;gap:22px}
+ .fr-text p{font-size:14px}
+ .fr-list{margin-top:16px}.fr-list li{font-size:13px;padding:10px 0 10px 22px}.fr-list li:before{top:16px}
+ .fr-visual{min-height:360px;padding:22px;border-radius:18px}
+ .fr-phone{width:180px}
+ .fr-duo .duo-back,.fr-duo .duo-front{width:150px}
+ .fr-duo .duo-back{transform:translateX(-46px) translateY(-10px)}.fr-duo .duo-front{transform:translateX(50px) translateY(12px)}
+ .details-grid{grid-template-columns:1fr 1fr;gap:10px}
+ .details-grid .detail{padding:16px 14px;border-bottom:1px solid var(--line)}
+ .detail .num{display:none}
+ .detail .glyph{width:36px;height:36px;margin:0 0 10px}
+ .detail .glyph svg{width:20px;height:20px}
+ .detail h3{font-size:18px;line-height:1.15;margin:0 0 8px}
+ .detail p{font-size:12px;line-height:1.55}
+ .team-cards{grid-template-columns:repeat(4,1fr);gap:8px}
+ .tc{padding:16px 4px 14px;border-radius:12px}
+ .av{width:42px;height:42px;font-size:19px}
+ .tc p{font-size:16px;margin-top:10px}
+ .team-note{margin-top:20px;font-size:14px}
+ .stack li{padding:12px 0;font-size:13px}
+ .build-actions{margin-top:24px}
+ .g-head h2{margin-top:12px}.g-viewport{margin-top:30px}.g-phone{width:170px}
+ .trailer{padding:56px 0 10px}
+ .closing h2{font-size:42px}
+ .footer-top{gap:24px}
+}
